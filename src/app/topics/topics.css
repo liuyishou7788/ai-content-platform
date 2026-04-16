@@ -1,0 +1,1483 @@
+.topic-page {
+  animation: fadeIn 0.4s ease;
+  padding: 0;
+  margin: 0;
+}
+
+/* ---- Novo页面标题区 ---- */
+.novo-page-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 24px;
+  background: linear-gradient(135deg, #4f6ef4 0%, #6b7ef4 50%, #8b9ef4 100%);
+  border-radius: 16px;
+  margin-bottom: 24px;
+  box-shadow: 0 8px 24px rgba(79, 110, 244, 0.25);
+}
+
+.novo-header-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.novo-header-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.25);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  flex-shrink: 0;
+}
+
+.novo-page-title {
+  font-size: 20px;
+  font-weight: 800;
+  color: white;
+  margin-bottom: 4px;
+  letter-spacing: -0.3px;
+}
+
+.novo-page-desc {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.novo-header-badge {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 9999px;
+  font-size: 13px;
+  font-weight: 600;
+  color: white;
+  backdrop-filter: blur(8px);
+}
+
+.page-header {
+  margin-bottom: 24px;
+}
+.page-header h1 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #111827;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.page-desc {
+  color: #6b7280;
+  font-size: 14px;
+  margin-top: 4px;
+}
+
+/* Base Card */
+.card {
+  background: white;
+  border-radius: 8px;
+  padding: 24px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+  border: 1px solid #e5e7eb;
+}
+
+/* Search Bar Container */
+.search-container {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.search-input-wrapper {
+  flex: 1;
+  position: relative;
+}
+
+.search-icon {
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #9ca3af;
+}
+
+.search-input {
+  width: 100%;
+  padding: 12px 14px 12px 40px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 15px;
+  color: #111827;
+  outline: none;
+  transition: all 0.2s;
+}
+
+.search-input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.btn-primary {
+  padding: 12px 24px;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: background 0.2s;
+}
+.btn-primary:hover {
+  background: #1d4ed8;
+}
+.btn-primary:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Video Grid list */
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.video-card {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  overflow: hidden;
+  transition: transform 0.2s, box-shadow 0.2s;
+  cursor: pointer;
+}
+.video-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.06);
+  border-color: #cbd5e1;
+}
+
+.video-thumb {
+  height: 160px;
+  background: #cbd5e1;
+  position: relative;
+}
+
+.video-duration {
+  position: absolute;
+  bottom: 8px;
+  right: 8px;
+  background: rgba(0,0,0,0.6);
+  color: white;
+  font-size: 11px;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-weight: 600;
+}
+
+.video-info {
+  padding: 16px;
+}
+
+.video-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: #111827;
+  line-height: 1.4;
+  margin-bottom: 12px;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.video-stats {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.stat-item {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+/* Common Tabs */
+.tabs {
+  display: flex;
+  gap: 24px;
+  border-bottom: 1px solid #e5e7eb;
+  margin-bottom: 24px;
+}
+
+.tab {
+  padding: 12px 4px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #6b7280;
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+  transition: all 0.2s;
+}
+
+.tab:hover {
+  color: #374151;
+}
+
+.tab.active {
+  color: #2563eb;
+  border-bottom-color: #2563eb;
+}
+
+/* ============================================================
+   Novo Design System — 参考Novo DasTalk全域获客平台
+   核心色值: #4f6ef4 (主蓝), #6b7ef4 (浅蓝), #e0e7ff (背景蓝)
+   ============================================================ */
+
+/* ---- Novo 按钮系统 ---- */
+.novo-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 10px 20px;
+  border-radius: 16px;
+  font-size: 14px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+.novo-btn-primary {
+  background: #4f6ef4;
+  color: white;
+  box-shadow: 0 4px 12px rgba(79, 110, 244, 0.3);
+}
+.novo-btn-primary:hover {
+  background: #3b5de8;
+  box-shadow: 0 6px 16px rgba(79, 110, 244, 0.4);
+  transform: translateY(-1px);
+}
+.novo-btn-primary:active { transform: translateY(0); }
+.novo-btn-secondary {
+  background: white;
+  color: #374151;
+  border: 1px solid #d1d5db;
+}
+.novo-btn-secondary:hover { background: #f9fafb; border-color: #9ca3af; }
+.novo-btn-sm { padding: 6px 14px; font-size: 12px; border-radius: 12px; }
+.novo-btn-lg { padding: 14px 28px; font-size: 15px; border-radius: 20px; }
+
+/* ---- Novo 输入框系统 ---- */
+.novo-input {
+  width: 100%;
+  padding: 12px 20px;
+  border: 1.5px solid #e5e7eb;
+  border-radius: 16px;
+  font-size: 14px;
+  font-family: inherit;
+  color: #111827;
+  background: white;
+  outline: none;
+  transition: all 0.2s ease;
+}
+.novo-input:focus {
+  border-color: #4f6ef4;
+  box-shadow: 0 0 0 3px rgba(79, 110, 244, 0.1);
+}
+.novo-input::placeholder { color: #9ca3af; }
+
+.novo-textarea {
+  width: 100%;
+  padding: 14px 20px;
+  border: 1.5px solid #e5e7eb;
+  border-radius: 16px;
+  font-size: 14px;
+  font-family: inherit;
+  color: #111827;
+  background: white;
+  outline: none;
+  resize: vertical;
+  transition: all 0.2s ease;
+  line-height: 1.6;
+}
+.novo-textarea:focus {
+  border-color: #4f6ef4;
+  box-shadow: 0 0 0 3px rgba(79, 110, 244, 0.1);
+}
+.novo-textarea::placeholder { color: #9ca3af; }
+
+/* ---- Novo 卡片系统 ---- */
+.novo-card {
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+  border: 1px solid #f0f0f0;
+  transition: all 0.2s ease;
+}
+.novo-card:hover { box-shadow: 0 6px 24px rgba(0, 0, 0, 0.1); }
+.novo-card-bordered {
+  background: white;
+  border-radius: 16px;
+  border: 1px solid #e5e7eb;
+  overflow: hidden;
+}
+.novo-card-header {
+  padding: 20px 24px;
+  border-bottom: 1px solid #f0f0f0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.novo-card-title {
+  font-size: 15px;
+  font-weight: 700;
+  color: #111827;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.novo-card-body { padding: 20px 24px; }
+
+/* ---- Novo 徽章/标签系统 ---- */
+.novo-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+.novo-badge-blue { background: #e0e7ff; color: #4f6ef4; }
+.novo-badge-green { background: #dcfce7; color: #16a34a; }
+.novo-badge-yellow { background: #fef3c7; color: #d97706; }
+.novo-badge-red { background: #fee2e2; color: #dc2626; }
+.novo-badge-gray { background: #f3f4f6; color: #6b7280; }
+
+.novo-tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 12px;
+  border-radius: 9999px;
+  font-size: 12px;
+  font-weight: 500;
+  background: #f3f4f6;
+  color: #374151;
+  border: 1px solid #e5e7eb;
+}
+.novo-tag-blue { background: #eff6ff; color: #2563eb; border-color: #bfdbfe; }
+
+/* ---- Novo Tab系统 ---- */
+.novo-tabs {
+  display: flex;
+  gap: 0;
+  border-bottom: 1px solid #e5e7eb;
+  margin-bottom: 20px;
+  overflow-x: auto;
+}
+.novo-tab {
+  padding: 10px 16px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #6b7280;
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.novo-tab:hover { color: #374151; }
+.novo-tab.active { color: #4f6ef4; border-bottom-color: #4f6ef4; }
+
+/* ---- Novo Modal系统 ---- */
+.novo-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(4px);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+.novo-modal {
+  background: white;
+  border-radius: 20px;
+  max-width: 900px;
+  width: 100%;
+  max-height: 90vh;
+  overflow: hidden;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.2);
+  animation: novoModalIn 0.25s ease;
+}
+.novo-modal-header {
+  background: #4f6ef4;
+  padding: 16px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.novo-modal-title { color: white; font-size: 16px; font-weight: 700; }
+.novo-modal-close {
+  background: rgba(255,255,255,0.2);
+  border: none;
+  color: white;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  transition: background 0.2s;
+}
+.novo-modal-close:hover { background: rgba(255,255,255,0.3); }
+.novo-modal-body {
+  padding: 24px;
+  overflow-y: auto;
+  max-height: calc(90vh - 60px);
+}
+
+/* ---- Novo 视频卡片 ---- */
+.novo-video-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 16px;
+}
+.novo-video-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #f0f0f0;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.novo-video-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(0,0,0,0.1);
+  border-color: #4f6ef4;
+}
+.novo-video-thumb {
+  position: relative;
+  aspect-ratio: 16/9;
+  background: #e5e7eb;
+  overflow: hidden;
+}
+.novo-video-thumb img { width: 100%; height: 100%; object-fit: cover; }
+.novo-video-platform-icon {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  width: 20px;
+  height: 20px;
+  border-radius: 4px;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: white;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.15);
+}
+.novo-video-duration {
+  position: absolute;
+  bottom: 8px;
+  right: 8px;
+  background: rgba(0,0,0,0.65);
+  color: white;
+  font-size: 11px;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-weight: 600;
+}
+.novo-video-info { padding: 12px; }
+.novo-video-title {
+  font-size: 13px;
+  font-weight: 600;
+  color: #111827;
+  line-height: 1.4;
+  margin-bottom: 8px;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.novo-video-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 11px;
+  color: #9ca3af;
+}
+.novo-video-stats { display: flex; align-items: center; gap: 8px; }
+
+/* ---- Novo 聊天气泡系统 ---- */
+.novo-chat-container {
+  display: flex;
+  gap: 20px;
+  height: calc(100vh - 180px);
+}
+.novo-chat-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+.novo-chat-sidebar {
+  width: 260px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.novo-chat-messages {
+  flex: 1;
+  overflow-y: auto;
+  padding: 16px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.novo-msg {
+  display: flex;
+  gap: 10px;
+  max-width: 80%;
+}
+.novo-msg.user { align-self: flex-end; flex-direction: row-reverse; }
+.novo-msg-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 700;
+}
+.novo-msg-avatar.ai {
+  background: linear-gradient(135deg, #4f6ef4, #6b7ef4);
+  color: white;
+}
+.novo-msg-avatar.user-avatar { background: #e0e7ff; color: #4f6ef4; }
+.novo-msg-bubble {
+  padding: 12px 16px;
+  border-radius: 16px;
+  font-size: 14px;
+  line-height: 1.6;
+  max-width: 100%;
+  word-break: break-word;
+}
+.novo-msg.ai .novo-msg-bubble {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-bottom-left-radius: 4px;
+}
+.novo-msg.user .novo-msg-bubble {
+  background: #e0e7ff;
+  color: #1e3a8a;
+  border-bottom-right-radius: 4px;
+}
+.novo-chat-input-area {
+  display: flex;
+  gap: 10px;
+  align-items: flex-end;
+  padding: 16px 0 0;
+  border-top: 1px solid #f0f0f0;
+}
+.novo-chat-input {
+  flex: 1;
+  padding: 12px 16px;
+  border: 1.5px solid #e5e7eb;
+  border-radius: 16px;
+  font-size: 14px;
+  font-family: inherit;
+  outline: none;
+  resize: none;
+  max-height: 120px;
+  transition: border-color 0.2s;
+}
+.novo-chat-input:focus { border-color: #4f6ef4; }
+.novo-chat-send {
+  width: 44px;
+  height: 44px;
+  border-radius: 14px;
+  background: #4f6ef4;
+  color: white;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: all 0.2s;
+}
+.novo-chat-send:hover { background: #3b5de8; }
+
+/* ---- Novo 快捷入口卡片 ---- */
+.novo-shortcut-card {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 14px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.novo-shortcut-card:hover {
+  border-color: #4f6ef4;
+  box-shadow: 0 4px 12px rgba(79, 110, 244, 0.1);
+}
+.novo-shortcut-icon { font-size: 20px; margin-bottom: 8px; }
+.novo-shortcut-title { font-size: 13px; font-weight: 700; color: #111827; margin-bottom: 4px; }
+.novo-shortcut-desc { font-size: 11px; color: #9ca3af; line-height: 1.4; }
+
+/* ---- Novo 历史记录 ---- */
+.novo-history-item {
+  padding: 10px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.novo-history-item:hover { background: #f3f4f6; }
+.novo-history-item.active { background: #e0e7ff; }
+.novo-history-title {
+  font-size: 12px;
+  color: #374151;
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.novo-history-delete {
+  background: none;
+  border: none;
+  color: #d1d5db;
+  cursor: pointer;
+  font-size: 14px;
+  opacity: 0;
+  transition: opacity 0.2s;
+  padding: 2px;
+}
+.novo-history-item:hover .novo-history-delete { opacity: 1; }
+
+/* ---- Novo 表单布局 ---- */
+.novo-form { display: flex; flex-direction: column; gap: 20px; }
+.novo-form-row { display: flex; align-items: flex-start; gap: 16px; }
+.novo-form-label {
+  width: 120px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #374151;
+  padding-top: 12px;
+  flex-shrink: 0;
+  text-align: right;
+}
+.novo-form-field { flex: 1; display: flex; flex-direction: column; gap: 6px; }
+.novo-form-hint { font-size: 12px; color: #9ca3af; }
+
+/* ---- Novo 平台标签页 ---- */
+.novo-platform-tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+.novo-platform-tab {
+  padding: 8px 16px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #6b7280;
+  background: white;
+  border: 1px solid #e5e7eb;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.novo-platform-tab:hover { color: #4f6ef4; border-color: #4f6ef4; }
+.novo-platform-tab.active { background: #4f6ef4; color: white; border-color: #4f6ef4; }
+
+/* ---- Novo 数据统计卡片 ---- */
+.novo-stat-card {
+  background: white;
+  border-radius: 12px;
+  padding: 16px;
+  border: 1px solid #f0f0f0;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.novo-stat-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+}
+.novo-stat-icon-blue { background: #e0e7ff; }
+.novo-stat-icon-green { background: #dcfce7; }
+.novo-stat-icon-yellow { background: #fef3c7; }
+.novo-stat-icon-red { background: #fee2e2; }
+.novo-stat-info { flex: 1; }
+.novo-stat-value { font-size: 20px; font-weight: 800; color: #111827; line-height: 1.2; }
+.novo-stat-label { font-size: 12px; color: #9ca3af; margin-top: 2px; }
+
+/* ---- Novo 状态圆点 ---- */
+.novo-status-dot { display: inline-flex; align-items: center; gap: 5px; font-size: 12px; }
+.novo-status-dot::before { content: ''; width: 6px; height: 6px; border-radius: 50%; flex-shrink: 0; }
+.novo-status-dot.online::before { background: #10b981; }
+.novo-status-dot.warning::before { background: #f59e0b; }
+.novo-status-dot.offline::before { background: #d1d5db; }
+
+/* ---- Novo 空状态 ---- */
+.novo-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px;
+  text-align: center;
+  color: #9ca3af;
+}
+.novo-empty-icon { font-size: 48px; margin-bottom: 16px; opacity: 0.5; }
+.novo-empty-title { font-size: 16px; font-weight: 600; color: #374151; margin-bottom: 8px; }
+.novo-empty-desc { font-size: 13px; margin-bottom: 20px; }
+
+/* ---- Novo 分类列表（左侧标签+右侧内容） ---- */
+.novo-category-layout { display: flex; gap: 20px; }
+.novo-category-nav {
+  width: 160px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.novo-category-item {
+  padding: 10px 14px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #6b7280;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.novo-category-item:hover { background: #f3f4f6; color: #374151; }
+.novo-category-item.active { background: #e0e7ff; color: #4f6ef4; }
+.novo-category-content { flex: 1; min-width: 0; }
+
+/* ---- Novo 搜索框（胶囊+图标） ---- */
+.novo-search-box { position: relative; width: 100%; }
+.novo-search-box .novo-input { padding-left: 44px; }
+.novo-search-icon {
+  position: absolute;
+  left: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #9ca3af;
+  pointer-events: none;
+}
+
+/* ---- Novo 分隔线 ---- */
+.novo-divider { height: 1px; background: #f0f0f0; margin: 16px 0; }
+
+/* ---- Novo 加载动画 ---- */
+.novo-spin {
+  display: inline-block;
+  width: 18px;
+  height: 18px;
+  border: 2px solid rgba(79, 110, 244, 0.2);
+  border-top-color: #4f6ef4;
+  border-radius: 50%;
+  animation: novoSpin 0.8s linear infinite;
+}
+@keyframes novoSpin { to { transform: rotate(360deg); } }
+
+/* ---- Novo 加载骨架屏 ---- */
+.novo-skeleton {
+  background: linear-gradient(90deg, #f3f4f6 25%, #e5e7eb 50%, #f3f4f6 75%);
+  background-size: 200% 100%;
+  animation: novoShimmer 1.5s infinite;
+  border-radius: 8px;
+}
+@keyframes novoShimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+/* ---- Novo 动画 ---- */
+@keyframes novoModalIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+.animate-fade-in { animation: fadeIn 0.4s ease; }
+.animate-slide-in { animation: slideIn 0.3s ease; }
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+@keyframes slideIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+
+/* ---- Novo 详情页布局 ---- */
+.novo-detail-page {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 0 40px;
+}
+
+/* ---- Novo 标题/副标题 ---- */
+.novo-title {
+  font-size: 24px;
+  font-weight: 800;
+  color: #1e3a8a;
+  text-align: center;
+  margin-bottom: 8px;
+  line-height: 1.3;
+}
+.novo-subtitle {
+  font-size: 14px;
+  color: #9ca3af;
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+/* ---- Novo 返回/历史按钮 ---- */
+.novo-back-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #6b7280;
+  background: white;
+  border: 1px solid #e5e7eb;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.novo-back-btn:hover {
+  background: #f9fafb;
+  color: #374151;
+  border-color: #d1d5db;
+}
+
+.novo-history-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #6b7280;
+  background: white;
+  border: 1px solid #e5e7eb;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.novo-history-btn:hover {
+  background: #f9fafb;
+  color: #374151;
+  border-color: #d1d5db;
+}
+
+/* ---- Novo 搜索按钮/输入框 ---- */
+.novo-search-input {
+  width: 100%;
+  padding: 14px 20px;
+  border: 1.5px solid #e5e7eb;
+  border-radius: 16px;
+  font-size: 14px;
+  font-family: inherit;
+  color: #111827;
+  background: white;
+  outline: none;
+  transition: all 0.2s;
+}
+.novo-search-input:focus {
+  border-color: #4f6ef4;
+  box-shadow: 0 0 0 3px rgba(79, 110, 244, 0.1);
+}
+
+.novo-search-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 14px 28px;
+  border-radius: 16px;
+  font-size: 15px;
+  font-weight: 700;
+  background: #4f6ef4;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s;
+  box-shadow: 0 4px 12px rgba(79, 110, 244, 0.3);
+  margin-top: 12px;
+}
+.novo-search-btn:hover {
+  background: #3b5de8;
+  box-shadow: 0 6px 16px rgba(79, 110, 244, 0.4);
+  transform: translateY(-1px);
+}
+.novo-search-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* ---- Novo 提示文字 ---- */
+.novo-hint {
+  font-size: 12px;
+  color: #9ca3af;
+  text-align: center;
+  margin-top: 12px;
+}
+
+/* ---- Novo 统计项 ---- */
+.novo-stats-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+  gap: 16px;
+  margin-top: 20px;
+}
+.novo-stat {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 16px;
+  text-align: center;
+}
+
+/* ---- Novo 视频Modal ---- */
+.novo-video-modal {
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid #e5e7eb;
+  transition: all 0.2s;
+}
+
+/* ---- Novo 视频文字 ---- */
+.novo-video-text {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 40px 12px 12px;
+  background: linear-gradient(transparent, rgba(0,0,0,0.7));
+  color: white;
+  font-size: 13px;
+  font-weight: 600;
+  border-radius: 0 0 8px 8px;
+}
+
+/* ---- Novo 素材卡片 ---- */
+.novo-material-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #f0f0f0;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  padding: 12px;
+}
+.novo-material-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  border-color: #4f6ef4;
+}
+
+/* ---- Novo 监控账号卡片 ---- */
+.novo-monitor-account-card {
+  background: white;
+  border-radius: 14px;
+  padding: 16px;
+  border: 1px solid #f0f0f0;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.novo-monitor-account-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  border-color: #4f6ef4;
+}
+
+/* ---- Novo 热榜系统 ---- */
+.novo-rank-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.novo-rank-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  background: white;
+}
+.novo-rank-item:hover {
+  background: #f9fafb;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+.novo-rank-item.top3 {
+  background: #f0f4ff;
+}
+.novo-rank-number {
+  width: 24px;
+  height: 24px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  font-weight: 800;
+  flex-shrink: 0;
+  background: #f3f4f6;
+  color: #6b7280;
+}
+.novo-rank-number.gold { background: #fef3c7; color: #d97706; }
+.novo-rank-number.silver { background: #f3f4f6; color: #6b7280; }
+.novo-rank-number.bronze { background: #fee2e2; color: #dc2626; }
+.novo-rank-info { flex: 1; min-width: 0; }
+.novo-rank-title {
+  font-size: 13px;
+  font-weight: 600;
+  color: #111827;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-bottom: 4px;
+}
+.novo-rank-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11px;
+  color: #9ca3af;
+}
+.novo-rank-bar-wrap {
+  width: 80px;
+  flex-shrink: 0;
+}
+.novo-progress-bar {
+  height: 6px;
+  background: #f3f4f6;
+  border-radius: 3px;
+  overflow: hidden;
+  margin-top: 4px;
+}
+.novo-progress-bar-fill {
+  height: 100%;
+  border-radius: 3px;
+  transition: width 0.3s ease;
+}
+.novo-rank-heat {
+  font-size: 12px;
+  font-weight: 700;
+  color: #ef4444;
+  min-width: 40px;
+  text-align: right;
+  flex-shrink: 0;
+}
+
+/* ---- Novo 快捷入口卡片网格（2列） ---- */
+.novo-expert-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+.novo-expert-card {
+  background: white;
+  border-radius: 14px;
+  padding: 20px 18px;
+  border: 1px solid #f0f0f0;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.novo-expert-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+  border-color: #4f6ef4;
+}
+.novo-expert-card-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+}
+.novo-expert-card-title {
+  font-size: 15px;
+  font-weight: 700;
+  color: #111827;
+}
+.novo-expert-card-desc {
+  font-size: 12px;
+  color: #6b7280;
+  line-height: 1.5;
+}
+
+/* ---- Novo 最近创作列表 ---- */
+.novo-recent-creation-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.novo-recent-creation-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  background: white;
+  border: 1px solid #f0f0f0;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.novo-recent-creation-item:hover {
+  background: #f9fafb;
+  border-color: #4f6ef4;
+  transform: translateX(4px);
+}
+.novo-recent-creation-thumb {
+  width: 60px;
+  height: 40px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  flex-shrink: 0;
+}
+.novo-recent-creation-info { flex: 1; min-width: 0; }
+.novo-recent-creation-title {
+  font-size: 13px;
+  font-weight: 600;
+  color: #111827;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-bottom: 2px;
+}
+.novo-recent-creation-meta {
+  font-size: 11px;
+  color: #9ca3af;
+}
+
+/* ---- Novo 灵感热榜布局 ---- */
+.novo-inspiration-layout {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+.novo-inspiration-left {
+  flex: 1;
+  min-width: 0;
+}
+.novo-inspiration-right {
+  width: 240px;
+  flex-shrink: 0;
+}
+.novo-inspiration-bottom {
+  margin-top: 20px;
+}
+
+/* ---- Novo 素材点赞数样式 ---- */
+.novo-material-likes {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  font-size: 11px;
+  color: #9ca3af;
+}
+
+/* =============================================
+   热点监控页面 CSS
+   ============================================= */
+
+/* 主体左右布局 */
+.ht-main-layout {
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+/* 左侧面板 */
+.ht-left-panel {
+  background: white;
+  border-radius: 14px;
+  border: 1px solid #f0f0f0;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+
+/* 搜索栏 */
+.ht-search-bar {
+  margin-bottom: 18px;
+}
+.ht-search-inner {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 16px;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  transition: all 0.2s;
+}
+.ht-search-inner:focus-within {
+  border-color: #4f6ef4;
+  box-shadow: 0 0 0 3px rgba(79, 110, 244, 0.1);
+  background: white;
+}
+.ht-search-input {
+  flex: 1;
+  border: none;
+  background: transparent;
+  font-size: 14px;
+  color: #374151;
+  outline: none;
+  font-family: inherit;
+}
+.ht-search-input::placeholder { color: #9ca3af; }
+
+/* 榜单列表 */
+.ht-rank-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.ht-rank-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.2s;
+  background: white;
+}
+.ht-rank-item:hover {
+  background: #f9fafb;
+}
+.ht-rank-item:first-child {
+  background: #fef2f2;
+}
+.ht-rank-item:first-child:hover {
+  background: #fee2e2;
+}
+
+.ht-rank-num {
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  font-weight: 800;
+  flex-shrink: 0;
+}
+
+.ht-rank-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.ht-rank-title {
+  font-size: 13px;
+  font-weight: 600;
+  color: #111827;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-bottom: 6px;
+}
+
+.ht-rank-meta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.ht-rank-platform {
+  font-size: 10px;
+  font-weight: 600;
+  color: white;
+  background: #4f6ef4;
+  padding: 2px 6px;
+  border-radius: 4px;
+  flex-shrink: 0;
+}
+
+.ht-heat-bar-wrap {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.ht-heat-bar {
+  flex: 1;
+  height: 6px;
+  background: #f3f4f6;
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.ht-heat-fill {
+  height: 100%;
+  border-radius: 3px;
+  transition: width 0.3s ease;
+}
+
+.ht-heat-value {
+  font-size: 11px;
+  font-weight: 700;
+  min-width: 45px;
+  text-align: right;
+}
+
+.ht-rank-trend {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  flex-shrink: 0;
+  min-width: 50px;
+  justify-content: flex-end;
+}
+
+/* 右侧面板 */
+.ht-right-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.ht-quick-header {
+  padding: 0 4px 10px;
+}
+
+.ht-quick-title {
+  font-size: 14px;
+  font-weight: 700;
+  color: #111827;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.ht-quick-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 4px;
+}
+
+.ht-quick-card {
+  background: white;
+  border-radius: 12px;
+  border: 1px solid #f0f0f0;
+  padding: 14px 12px;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.ht-quick-card:hover {
+  border-color: #4f6ef4;
+  box-shadow: 0 2px 8px rgba(79, 110, 244, 0.1);
+  transform: translateY(-2px);
+}
+
+.ht-quick-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ht-quick-text {
+  flex: 1;
+}
+
+.ht-quick-card-title {
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 2px;
+}
+
+.ht-quick-card-desc {
+  font-size: 10px;
+  color: #9ca3af;
+  line-height: 1.3;
+}
+
+/* AI灵感专家 2列×5行 */
+.ht-expert-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.ht-expert-card {
+  background: white;
+  border-radius: 10px;
+  border: 1px solid #f0f0f0;
+  padding: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.ht-expert-card:hover {
+  border-color: #4f6ef4;
+  background: #f8faff;
+  transform: translateY(-1px);
+}
+
+.ht-expert-title {
+  font-size: 12px;
+  font-weight: 700;
+}
